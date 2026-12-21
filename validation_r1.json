@@ -1,0 +1,44 @@
+{
+  "aoml_vs_rads": {
+    "r_u": 0.354,
+    "r_v": 0.258,
+    "vector_rmse_ms": 0.475
+  },
+  "gdp_velocity_all": {
+    "n_samples": 1948,
+    "r_u": 0.711,
+    "r_v": 0.565,
+    "obs_mean_speed": 0.248,
+    "mod_mean_speed": 0.265,
+    "vector_rmse_ms": 0.244,
+    "speed_bias_ms": 0.017
+  },
+  "gdp_velocity_drogued": {
+    "n_samples": 1522,
+    "r_u": 0.718,
+    "r_v": 0.562,
+    "obs_mean_speed": 0.24,
+    "mod_mean_speed": 0.266,
+    "vector_rmse_ms": 0.244,
+    "speed_bias_ms": 0.026
+  },
+  "gdp_velocity_undrogued": {
+    "n_samples": 426,
+    "r_u": 0.71,
+    "r_v": 0.575,
+    "obs_mean_speed": 0.276,
+    "mod_mean_speed": 0.262,
+    "vector_rmse_ms": 0.243,
+    "speed_bias_ms": -0.014
+  },
+  "gdp_5day_displacement": {
+    "n_pairs": 2709,
+    "obs_median_km": 86.9,
+    "mod_median_km": 49.0,
+    "obs_rms_disp_km": 110.3,
+    "mod_rms_disp_km": 81.4,
+    "sep_median_km": 72.4,
+    "sep_mean_km": 83.1,
+    "disp_r": 0.236
+  }
+}

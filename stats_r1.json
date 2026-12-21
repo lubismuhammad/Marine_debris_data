@@ -1,0 +1,163 @@
+{
+  "centers": [
+    [
+      135.0,
+      0.5
+    ],
+    [
+      119.5,
+      12.0
+    ],
+    [
+      96.5,
+      0.5
+    ],
+    [
+      113.5,
+      6.5
+    ],
+    [
+      116.5,
+      18.0
+    ]
+  ],
+  "peak_C_CYC": [
+    13.91,
+    12.72,
+    6.24,
+    5.38,
+    5.34
+  ],
+  "peak_C_retained": [
+    1.01,
+    0.05,
+    0.26,
+    0.02,
+    0.05
+  ],
+  "Rc_km": [
+    null,
+    null,
+    214.4,
+    null,
+    502.2
+  ],
+  "Reff_km": [
+    96.3,
+    83.1,
+    124.7,
+    134.3,
+    151.3
+  ],
+  "D_u6": [
+    0.063,
+    0.092,
+    -0.044,
+    0.017,
+    -0.008
+  ],
+  "center_med_transit_days": [
+    475.0,
+    425.0,
+    337.5,
+    425.0,
+    240.0
+  ],
+  "global_med_arrival_days": 250.0,
+  "global_fp_min_days": 5.0,
+  "global_fp_max_days": 730.0,
+  "djf_jja_r": 0.351,
+  "djf_jja_r2": 0.123,
+  "djf_jja_jaccard_gt5": 0.083,
+  "djf_jja_top_shift_km": 3842.4,
+  "max_DJF": 124.8,
+  "max_JJA": 310.87,
+  "max_CYC": 222.07,
+  "frac_gt5_CYC": 1.13,
+  "frac_lt01_CYC": 12.52,
+  "trans_stats": {
+    "ANN": {
+      "total_released": 356460,
+      "survived_frac": 0.9124866745216854,
+      "beached_frac": 0.0732845200022443,
+      "exited_frac": 0.014228805476070246,
+      "mean_destinations": 2.8623127419626324
+    },
+    "DJF": {
+      "total_released": 356460,
+      "survived_frac": 0.9325702743645851,
+      "beached_frac": 0.05260057229422656,
+      "exited_frac": 0.014829153341188351,
+      "mean_destinations": 2.9686921393704764
+    },
+    "MAM": {
+      "total_released": 356460,
+      "survived_frac": 0.9083908432923751,
+      "beached_frac": 0.07771418953038209,
+      "exited_frac": 0.013894967177242888,
+      "mean_destinations": 3.0005049654940246
+    },
+    "JJA": {
+      "total_released": 356460,
+      "survived_frac": 0.9274084048701117,
+      "beached_frac": 0.058099085451383044,
+      "exited_frac": 0.014492509678505303,
+      "mean_destinations": 2.9676822083824272
+    },
+    "SON": {
+      "total_released": 356460,
+      "survived_frac": 0.9115749312685856,
+      "beached_frac": 0.0805476070246311,
+      "exited_frac": 0.00787746170678337,
+      "mean_destinations": 2.993267126746339
+    }
+  },
+  "mass_logs": {
+    "ANN": {
+      "1": 0.2326801904675255,
+      "3": 0.22750297452388704,
+      "10": 0.2373843120073536
+    },
+    "DJF": {
+      "1": 0.6223120301044951,
+      "3": 0.8022677614452616,
+      "10": 1.1751397623260726
+    },
+    "JJA": {
+      "1": 0.7349740726519637,
+      "3": 1.107363113313539,
+      "10": 2.365454857130782
+    },
+    "CYC": {
+      "1": 0.4376901922297119,
+      "3": 0.4579378565089521,
+      "10": 0.5461120075424065
+    }
+  },
+  "conv_test": {
+    "8": {
+      "corr_vs_120": 0.4197,
+      "mean_center_disp_km": 939.7,
+      "max_center_disp_km": 1343.9,
+      "mean_peak_diff_pct": 213.2
+    },
+    "15": {
+      "corr_vs_120": 0.5245,
+      "mean_center_disp_km": 1126.2,
+      "max_center_disp_km": 1509.2,
+      "mean_peak_diff_pct": 13.3
+    },
+    "30": {
+      "corr_vs_120": 0.8454,
+      "mean_center_disp_km": 703.4,
+      "max_center_disp_km": 1493.4,
+      "mean_peak_diff_pct": 53.2
+    },
+    "60": {
+      "corr_vs_120": 0.7664,
+      "mean_center_disp_km": 850.3,
+      "max_center_disp_km": 1501.8,
+      "mean_peak_diff_pct": 40.3
+    }
+  }
+}
